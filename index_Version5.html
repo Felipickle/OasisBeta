@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Oasis</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside id="sidebar">
+    <div class="logo">Oasis</div>
+    <nav>
+      <ul>
+        <li><a href="#dashboard">Dashboard</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#notes">Notes</a></li>
+        <li><a href="#settings">Settings</a></li>
+        <li><a href="#snake">Snake Game</a></li>
+      </ul>
+    </nav>
+  </aside>
+  <main>
+    <header>
+      <button id="menu-toggle" aria-label="Open menu">&#9776;</button>
+      <h1>Welcome to Oasis</h1>
+    </header>
+    <section id="dashboard">
+      <h2>Dashboard</h2>
+      <p>Your main landing page info goes here.</p>
+    </section>
+    <section id="projects">
+      <h2>Projects</h2>
+      <ul>
+        <li>Sample Project A</li>
+        <li>Sample Project B</li>
+      </ul>
+    </section>
+    <section id="notes">
+      <h2>Notes</h2>
+      <p>Jot down quick ideas or reminders.</p>
+    </section>
+    <section id="settings">
+      <h2>Settings</h2>
+      <p>Personalize your Oasis.</p>
+    </section>
+    <section id="snake" style="display:none;">
+      <h2>Snake Game</h2>
+      <canvas id="snake-canvas" width="320" height="320"></canvas>
+      <p id="snake-score">Score: 0</p>
+      <div style="text-align:center;">
+        <button id="snake-restart">Restart</button>
+        <button id="snake-fullscreen">Fullscreen</button>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+  <script src="snake.js"></script>
+</body>
+</html>
